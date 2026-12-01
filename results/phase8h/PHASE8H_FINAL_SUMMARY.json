@@ -1,0 +1,35 @@
+{
+  "phase": "8H",
+  "status": "complete",
+  "analysis_status": "final_locked_test_no_further_tuning",
+  "runs": 10,
+  "conditions": [
+    "gold_only",
+    "gb_plst"
+  ],
+  "seeds": [
+    13,
+    21,
+    42,
+    87,
+    100
+  ],
+  "test_sha256": "f48cd94be42cf465934e197906ecc1a7bd0cc2b54f09f0e6b6638944c1aba344",
+  "gold_only_test_micro_f1_mean": 0.6504330891939658,
+  "gb_plst_test_micro_f1_mean": 0.662613017277216,
+  "gb_plst_minus_gold_mean_delta": 0.012179928083250146,
+  "gb_plst_vs_gold_wins_ties_losses": [
+    3,
+    0,
+    2
+  ],
+  "paired_t_pvalue": 0.37131720259361883,
+  "wilcoxon_pvalue": 0.4375,
+  "exact_sign_flip_pvalue": 0.4375,
+  "cohen_dz": 0.4499131572504017,
+  "bootstrap_delta_ci95": [
+    -0.00878044171421528,
+    0.03327970657642745
+  ],
+  "warning": "These are final test results. No method selection, hyperparameter tuning, or run exclusion is permitted after this point."
+}

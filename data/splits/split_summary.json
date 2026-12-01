@@ -1,0 +1,94 @@
+{
+  "dataset": "NER Banyumasan Batch 01 GOLD v1.0",
+  "strategy": "document-grouped 80/10/10; best of deterministic candidate seeds",
+  "base_seed": 20261112,
+  "selected_candidate_seed": 20262742,
+  "candidate_count": 10000,
+  "selection_score": 0.3174001739932202,
+  "stats": {
+    "train": {
+      "sentences": 240,
+      "tokens": 8041,
+      "documents": 91,
+      "mentions": {
+        "PER": 212,
+        "LOC": 264,
+        "ORG": 196,
+        "MISC": 123
+      },
+      "sources": {
+        "SRC001_MIXED_UNKNOWN": 61,
+        "SRC002_ANTOLOGI_GURU_NGAPAK": 58,
+        "SRC003_HAMIDIN_COLLECTION_UNKNOWN_TITLE": 6,
+        "SRC004_DORESANI": 33,
+        "SRC005_JUGURAN_BANYUMASAN_KANG_MUL": 29,
+        "SRC006_KEMBANG_GLEPANG_PROSA": 45,
+        "SRC007_KEMBANG_GLEPANG_GURITAN": 8
+      }
+    },
+    "validation": {
+      "sentences": 30,
+      "tokens": 974,
+      "documents": 11,
+      "mentions": {
+        "PER": 27,
+        "LOC": 31,
+        "ORG": 12,
+        "MISC": 21
+      },
+      "sources": {
+        "SRC001_MIXED_UNKNOWN": 11,
+        "SRC002_ANTOLOGI_GURU_NGAPAK": 1,
+        "SRC004_DORESANI": 10,
+        "SRC005_JUGURAN_BANYUMASAN_KANG_MUL": 6,
+        "SRC006_KEMBANG_GLEPANG_PROSA": 1,
+        "SRC007_KEMBANG_GLEPANG_GURITAN": 1
+      }
+    },
+    "test": {
+      "sentences": 30,
+      "tokens": 1082,
+      "documents": 12,
+      "mentions": {
+        "PER": 30,
+        "LOC": 55,
+        "ORG": 23,
+        "MISC": 9
+      },
+      "sources": {
+        "SRC001_MIXED_UNKNOWN": 6,
+        "SRC002_ANTOLOGI_GURU_NGAPAK": 5,
+        "SRC004_DORESANI": 5,
+        "SRC005_JUGURAN_BANYUMASAN_KANG_MUL": 12,
+        "SRC006_KEMBANG_GLEPANG_PROSA": 1,
+        "SRC007_KEMBANG_GLEPANG_GURITAN": 1
+      }
+    }
+  },
+  "entity_surface_overlap": {
+    "validation": {
+      "unique_entity_surfaces": 70,
+      "also_seen_in_train": 17,
+      "overlap_rate": 0.24285714285714285
+    },
+    "test": {
+      "unique_entity_surfaces": 86,
+      "also_seen_in_train": 11,
+      "overlap_rate": 0.12790697674418605
+    }
+  },
+  "leakage_checks": {
+    "document_group_overlap": 0
+  },
+  "input_sha256": {
+    "Corpus-Banyumasan-Batch01-GOLD.json": "424747d03250cbc4eabbd633bfb6a0e1cc35d646327569d7e214028853c26ece",
+    "Corpus-Banyumasan-Batch01-GOLD.conll": "419675688e27a76fc5d6a24c2d303a15faf6773754d6daef97e7369a13658b6d",
+    "Batch01-Sentence-Mapping.csv": "5d9a1bb0253fe131706855800286e52fcd33a2c6b7002bc3877c82ae3a50409c"
+  },
+  "output_sha256": {
+    "train.conll": "2191d46f6a5565e7d6a34ae17d4d27cc5fcbaad7029db19bcc93f47842b4f004",
+    "validation.conll": "a3e622b70d3d5ddc4eb6307e58e891db19e622de2fd8cdadb66687b753e97e01",
+    "test.conll": "f48cd94be42cf465934e197906ecc1a7bd0cc2b54f09f0e6b6638944c1aba344"
+  },
+  "locked_test_sha256": "f48cd94be42cf465934e197906ecc1a7bd0cc2b54f09f0e6b6638944c1aba344"
+}

@@ -1,0 +1,30 @@
+{
+  "phase": "8G",
+  "status": "complete",
+  "runs": 20,
+  "conditions": [
+    "gold_only",
+    "primary_hard",
+    "primary_masked_o",
+    "gb_plst"
+  ],
+  "seeds": [
+    13,
+    21,
+    42,
+    87,
+    100
+  ],
+  "best_condition_by_mean_micro_f1": "gb_plst",
+  "best_mean_micro_f1": 0.8257636131605478,
+  "gb_plst_vs_gold_mean_delta": 0.002359525051384903,
+  "gb_plst_vs_gold_wins_ties_losses": [
+    2,
+    0,
+    3
+  ],
+  "gb_plst_vs_gold_paired_t_p_holm": 1.0,
+  "gb_plst_vs_gold_wilcoxon_p_holm": 1.0,
+  "locked_test_used": false,
+  "warning": "Validation multi-seed results select the final method; locked test remains unopened."
+}

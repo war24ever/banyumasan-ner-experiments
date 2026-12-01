@@ -1,0 +1,27 @@
+experiment: banyumasan_transformer_multiseed_validation
+models:
+  mbert: google-bert/bert-base-multilingual-cased
+  indobert: indobenchmark/indobert-base-p1
+  xlmr_base: FacebookAI/xlm-roberta-base
+seeds: [13, 21, 42, 87, 100]
+locked_test_used: false
+full_determinism: true
+learning_rate: 2.0e-5
+epochs: 30
+patience: 10
+batch_size: 8
+gradient_accumulation: 2
+effective_batch_size: 16
+max_length: 256
+primary_metric: strict_entity_micro_f1
+secondary_diagnostics:
+  confusion_matrix: token_level_collapsed_bio
+  roc_auc: token_level_one_vs_rest_collapsed_bio
+progress_reporting:
+  step_interval_percent: 5
+  epoch_metrics: true
+  dynamic_eta: true
+  persistent_jsonl_log: true
+resume:
+  checkpoint_resume: true
+  google_drive_results: true

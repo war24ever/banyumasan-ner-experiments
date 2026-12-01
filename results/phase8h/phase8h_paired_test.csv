@@ -1,0 +1,2 @@
+baseline,candidate,mean_delta_test_micro_f1,bootstrap_ci95_low,bootstrap_ci95_high,paired_t_statistic,paired_t_pvalue,wilcoxon_statistic,wilcoxon_pvalue,exact_sign_flip_pvalue,cohen_dz,wins,ties,losses
+gold_only,gb_plst,0.012179928083250146,-0.00878044171421528,0.03327970657642745,1.0060364035834506,0.37131720259361883,4.0,0.4375,0.4375,0.4499131572504017,3,0,2

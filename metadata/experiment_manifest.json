@@ -1,0 +1,52 @@
+{
+  "project": "Banyumasan Named Entity Recognition",
+  "experiment": "transformer_multiseed_validation_v1",
+  "status": "completed_validation",
+  "models": {
+    "mbert": "google-bert/bert-base-multilingual-cased",
+    "indobert": "indobenchmark/indobert-base-p1",
+    "xlmr_base": "FacebookAI/xlm-roberta-base"
+  },
+  "seeds": [13, 21, 42, 87, 100],
+  "hyperparameters": {
+    "learning_rate": 0.00002,
+    "max_epochs": 30,
+    "early_stopping_patience": 10,
+    "batch_size": 8,
+    "gradient_accumulation": 2,
+    "effective_batch_size": 16,
+    "max_length": 256,
+    "full_determinism": true
+  },
+  "evaluation": {
+    "split": "validation",
+    "primary_metric": "strict_entity_micro_f1",
+    "locked_test_used": false,
+    "secondary_diagnostics": [
+      "entity_macro_f1",
+      "per_class_f1",
+      "token_accuracy",
+      "token_confusion_matrix_collapsed_bio",
+      "token_roc_auc_one_vs_rest_collapsed_bio"
+    ]
+  },
+  "dataset": {
+    "name": "NER Banyumasan Batch 01 GOLD v1.0",
+    "split_strategy": "document-grouped 80/10/10",
+    "train_sha256": "2191d46f6a5565e7d6a34ae17d4d27cc5fcbaad7029db19bcc93f47842b4f004",
+    "validation_sha256": "a3e622b70d3d5ddc4eb6307e58e891db19e622de2fd8cdadb66687b753e97e01",
+    "locked_test_sha256": "f48cd94be42cf465934e197906ecc1a7bd0cc2b54f09f0e6b6638944c1aba344",
+    "public_corpus_included": false
+  },
+  "original_runtime": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "gpu": "Tesla T4"
+  },
+  "aggregate_results": {
+    "mbert_micro_f1_mean": 0.774306,
+    "indobert_micro_f1_mean": 0.753491,
+    "xlmr_base_micro_f1_mean": 0.819867
+  },
+  "release_date": "2026-11-20"
+}

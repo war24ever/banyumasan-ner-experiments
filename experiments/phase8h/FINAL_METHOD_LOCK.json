@@ -1,0 +1,75 @@
+{
+  "phase": "8H",
+  "lock_date": "2026-11-26",
+  "purpose": "Final one-time evaluation on the previously locked test split",
+  "selection_evidence": {
+    "source_phase": "8G",
+    "phase8g_results_sha256": "e4c7043d33ac0df76137871e330e30cac4f6f0d9e90e4b0b68c95d2db828b2f3",
+    "gold_only_validation_micro_f1_mean": 0.823404088477929,
+    "gb_plst_validation_micro_f1_mean": 0.8257636131605478,
+    "mean_delta_gb_plst_minus_gold": 0.002359525051384903,
+    "paired_seed_wins_ties_losses": [2, 0, 3],
+    "holm_adjusted_paired_t_pvalue": 1.0,
+    "interpretation": "GB-PLST is the frozen semi-supervised candidate because it had the highest mean validation micro-F1 and recovered the large degradation of naive pseudo-labeling. It was not significantly better than GOLD-only."
+  },
+  "frozen_conditions": [
+    "gold_only",
+    "gb_plst"
+  ],
+  "paired_seeds": [13, 21, 42, 87, 100],
+  "model": "FacebookAI/xlm-roberta-base",
+  "training": {
+    "learning_rate": 2e-05,
+    "batch_size": 8,
+    "gradient_accumulation": 2,
+    "effective_batch_size": 16,
+    "max_length": 256,
+    "max_steps": 600,
+    "eval_steps": 100,
+    "early_stopping_patience": 3,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "selection_metric": "validation strict entity-level micro-F1"
+  },
+  "methods": {
+    "gold_only": {
+      "pseudo_data": false,
+      "mask_pseudo_o": false,
+      "balance_gold": false
+    },
+    "gb_plst": {
+      "pseudo_data": true,
+      "mask_pseudo_o": true,
+      "balance_gold": true,
+      "gold_repeat_factor": 8,
+      "confidence_weighting": false,
+      "class_weighting": false
+    }
+  },
+  "input_sha256": {
+    "gold_train.conll": "2191d46f6a5565e7d6a34ae17d4d27cc5fcbaad7029db19bcc93f47842b4f004",
+    "validation.conll": "a3e622b70d3d5ddc4eb6307e58e891db19e622de2fd8cdadb66687b753e97e01",
+    "primary_pseudo.jsonl": "b2eda3ae17ae528bad006ce422bf7ba6ee3b552248822d437e5d0c84f87e06d9",
+    "test.conll": "f48cd94be42cf465934e197906ecc1a7bd0cc2b54f09f0e6b6638944c1aba344"
+  },
+  "test_policy": {
+    "use": "final evaluation only",
+    "allow_hyperparameter_tuning_after_opening": false,
+    "allow_method_selection_after_opening": false,
+    "report_all_prespecified_runs": true,
+    "primary_metric": "strict entity-level micro-F1",
+    "secondary_metrics": [
+      "strict entity-level macro-F1",
+      "per-class F1",
+      "precision",
+      "recall",
+      "token accuracy"
+    ],
+    "claim_rules": {
+      "superiority": "Claim only when the mean paired difference is positive and inferential evidence is consistent; always report effect size, interval, and win/tie/loss.",
+      "no_significant_difference": "Do not describe a non-significant result as proof of equivalence.",
+      "negative_result": "If GB-PLST does not outperform GOLD-only, retain and report the result without additional test-driven tuning.",
+      "locked_test": "All ten prespecified runs must be reported."
+    }
+  }
+}

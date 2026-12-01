@@ -1,0 +1,16 @@
+entity_label,review_status,mention_count
+LOC,improvement priority,6
+LOC,regression priority,5
+LOC,stable correct,41
+LOC,stable difficult,3
+MISC,improvement priority,2
+MISC,regression priority,1
+MISC,stable correct,3
+MISC,stable difficult,3
+ORG,improvement priority,5
+ORG,stable correct,9
+ORG,stable difficult,9
+PER,improvement priority,1
+PER,regression priority,4
+PER,stable correct,14
+PER,stable difficult,11
