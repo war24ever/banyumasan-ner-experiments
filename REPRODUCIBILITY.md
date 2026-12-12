@@ -35,3 +35,11 @@ Models are paired by seed. The aggregate script reports paired t-tests, exact Wi
 
 Do not use the test split for threshold tuning, model selection, early stopping, pseudo-label selection, or error-driven method revision. Open it only after the method, ablations, and reporting plan have been frozen.
 
+## Phase 10B factorial ablation
+
+The Phase 10B configuration is frozen in `experiments/phase10b/EXPERIMENT_LOCK_10B.json`. It uses XLM-R base, five paired seeds, a maximum of 600 steps, evaluation every 100 steps, and early-stopping patience of 3. All Phase 10B comparisons use the validation split; the locked test is not used.
+
+## Phase 10C pseudo-label audit
+
+The Round-2 audit uses a sample fixed before review. Strict precision is `ACCEPT / reviewed`; span validity is `(ACCEPT + RELABEL) / reviewed`. Overall estimates are weighted by the final class population, and class-specific intervals use Wilson 95% intervals. Row-level annotations remain private.
+
