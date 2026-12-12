@@ -1,0 +1,35 @@
+{
+  "phase": "10B",
+  "lock_date": "2026-12-01",
+  "status": "prespecified_before_new_runs",
+  "design": "paired-seed 2x2 factorial ablation on validation only",
+  "new_condition": "primary_balanced_hard",
+  "new_runs": 5,
+  "seeds": [13, 21, 42, 87, 100],
+  "model": "FacebookAI/xlm-roberta-base",
+  "training": {
+    "learning_rate": 0.00002,
+    "batch_size": 8,
+    "gradient_accumulation": 2,
+    "effective_batch_size": 16,
+    "max_length": 256,
+    "max_steps": 600,
+    "eval_steps": 100,
+    "early_stopping_patience": 3
+  },
+  "new_condition_configuration": {
+    "pseudo_data": true,
+    "mask_pseudo_o": false,
+    "balance_gold": true,
+    "confidence_weighting": false,
+    "class_weighting": false
+  },
+  "primary_metric": "validation strict entity-level micro-F1",
+  "locked_test_used": false,
+  "forbidden": [
+    "loading test.conll",
+    "using Phase 8H test scores for model selection",
+    "excluding completed seeds after observing results",
+    "changing the fixed budget after observing Phase 10B results"
+  ]
+}

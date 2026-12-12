@@ -1,0 +1,27 @@
+{
+  "project": "Banyumasan Named Entity Recognition Experiments",
+  "release": "0.4.0",
+  "release_date": "2026-12-12",
+  "included_phases": ["baseline", "8G", "8H", "9", "10B", "10C"],
+  "phase10b": {
+    "design": "paired-seed 2x2 factorial ablation on validation",
+    "seeds": [13, 21, 42, 87, 100],
+    "locked_test_used": false,
+    "gb_plst_micro_f1_mean": 0.8258,
+    "hard_pseudolabel_micro_f1_mean": 0.7126
+  },
+  "phase10c": {
+    "population_spans": 2892,
+    "reviewed_spans": 400,
+    "population_weighted_strict_precision": 0.985,
+    "population_weighted_span_validity": 0.9867
+  },
+  "excluded_private_material": [
+    "full corpus splits",
+    "pseudo-labelled sentence text",
+    "row-level predictions",
+    "manual audit workbooks",
+    "reviewer identities",
+    "row-level adjudication logs"
+  ]
+}

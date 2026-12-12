@@ -1,0 +1,120 @@
+{
+  "phase": "10B",
+  "status": "complete",
+  "design": "2x2 paired-seed factorial ablation on validation only",
+  "factors": {
+    "mask_pseudo_o": [
+      false,
+      true
+    ],
+    "balance_gold": [
+      false,
+      true
+    ]
+  },
+  "conditions": [
+    "gold_only",
+    "primary_hard",
+    "primary_masked_o",
+    "primary_balanced_hard",
+    "gb_plst"
+  ],
+  "seeds": [
+    13,
+    21,
+    42,
+    87,
+    100
+  ],
+  "new_runs": 5,
+  "reference_runs": 20,
+  "locked_test_used": false,
+  "effects": {
+    "mask_pseudo_o_main_effect": {
+      "effect": "mask_pseudo_o_main_effect",
+      "mean_delta_micro_f1": 0.02290382820644783,
+      "std": 0.008357701242060627,
+      "t_ci95_low": 0.012526371466438245,
+      "t_ci95_high": 0.033281284946457414,
+      "bootstrap_ci95_low": 0.01617791026378603,
+      "bootstrap_ci95_high": 0.029025149096331006,
+      "paired_t_statistic": 6.1278233489436476,
+      "paired_t_pvalue": 0.0035933791772279765,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_pvalue": 0.0625,
+      "cohen_dz": 2.740445912469682,
+      "positive_seeds": 5,
+      "zero_seeds": 0,
+      "negative_seeds": 0
+    },
+    "gold_balancing_main_effect": {
+      "effect": "gold_balancing_main_effect",
+      "mean_delta_micro_f1": 0.09024004336711863,
+      "std": 0.019326454144030236,
+      "t_ci95_low": 0.06624308104354029,
+      "t_ci95_high": 0.11423700569069697,
+      "bootstrap_ci95_low": 0.07435488974875555,
+      "bootstrap_ci95_high": 0.10417037076775029,
+      "paired_t_statistic": 10.440760097926972,
+      "paired_t_pvalue": 0.00047546529086929735,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_pvalue": 0.0625,
+      "cohen_dz": 4.6692498631464145,
+      "positive_seeds": 5,
+      "zero_seeds": 0,
+      "negative_seeds": 0
+    },
+    "mask_x_balance_interaction": {
+      "effect": "mask_x_balance_interaction",
+      "mean_delta_micro_f1": 0.041115011893398654,
+      "std": 0.019556993355734225,
+      "t_ci95_low": 0.0168317973304732,
+      "t_ci95_high": 0.06539822645632411,
+      "bootstrap_ci95_low": 0.02639024571089079,
+      "bootstrap_ci95_high": 0.0557693017759953,
+      "paired_t_statistic": 4.7009251277572055,
+      "paired_t_pvalue": 0.009302021628690834,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_pvalue": 0.0625,
+      "cohen_dz": 2.102317628560399,
+      "positive_seeds": 5,
+      "zero_seeds": 0,
+      "negative_seeds": 0
+    },
+    "gb_plst_minus_primary_hard": {
+      "effect": "gb_plst_minus_primary_hard",
+      "mean_delta_micro_f1": 0.11314387157356645,
+      "std": 0.017517228988238397,
+      "t_ci95_low": 0.09139335899057945,
+      "t_ci95_high": 0.13489438415655347,
+      "bootstrap_ci95_low": 0.10010388064252576,
+      "bootstrap_ci95_high": 0.12708926132627232,
+      "paired_t_statistic": 14.44277449623287,
+      "paired_t_pvalue": 0.00013359635662844814,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_pvalue": 0.0625,
+      "cohen_dz": 6.459005111455396,
+      "positive_seeds": 5,
+      "zero_seeds": 0,
+      "negative_seeds": 0
+    },
+    "gb_plst_minus_gold_only": {
+      "effect": "gb_plst_minus_gold_only",
+      "mean_delta_micro_f1": 0.002359525051384903,
+      "std": 0.031033312010370056,
+      "t_ci95_low": -0.03617342121691614,
+      "t_ci95_high": 0.04089247131968595,
+      "bootstrap_ci95_low": -0.02182062935191844,
+      "bootstrap_ci95_high": 0.02653967945468825,
+      "paired_t_statistic": 0.17001274010802606,
+      "paired_t_pvalue": 0.8732524927147456,
+      "wilcoxon_statistic": 7.0,
+      "wilcoxon_pvalue": 1.0,
+      "cohen_dz": 0.07603200878451023,
+      "positive_seeds": 2,
+      "zero_seeds": 0,
+      "negative_seeds": 3
+    }
+  },
+  "warning": "Exploratory validation-stage ablation only. The Phase 8H locked test must not be reopened or used for tuning."
+}

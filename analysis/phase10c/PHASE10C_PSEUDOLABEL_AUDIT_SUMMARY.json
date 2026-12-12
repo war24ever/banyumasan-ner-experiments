@@ -1,0 +1,210 @@
+{
+  "phase": "10C",
+  "analysis_date": "2026-12-05",
+  "sampling_frame": "primary_class_adaptive_audited final pseudo-label dataset",
+  "selection_seed": 20261204,
+  "sample_size": 400,
+  "population_size": 2892,
+  "decision_counts": {
+    "ACCEPT": 393,
+    "REJECT": 4,
+    "RELABEL": 3
+  },
+  "overall_unweighted": {
+    "n": 400,
+    "accept": 393,
+    "reject": 4,
+    "relabel": 3,
+    "strict_precision": 0.9825,
+    "span_validity": 0.99,
+    "strict_precision_wilson_95": {
+      "lower": 0.964322927074442,
+      "upper": 0.991497708892962
+    },
+    "span_validity_wilson_95": {
+      "lower": 0.9745734353473804,
+      "upper": 0.996104516205009
+    }
+  },
+  "population_weighted": {
+    "strict_precision": {
+      "estimate": 0.9850190179806363,
+      "standard_error": 0.0065149380287328066,
+      "ci95_lower": 0.9722499740828097,
+      "ci95_upper": 0.9977880618784629,
+      "method": "stratified finite-population normal approximation"
+    },
+    "span_validity": {
+      "estimate": 0.9866926002766253,
+      "standard_error": 0.006488380238457812,
+      "ci95_lower": 0.9739756086912466,
+      "ci95_upper": 0.9994095918620041,
+      "method": "stratified finite-population normal approximation"
+    }
+  },
+  "by_class": {
+    "PER": {
+      "n": 200,
+      "accept": 197,
+      "reject": 3,
+      "relabel": 0,
+      "strict_precision": 0.985,
+      "span_validity": 0.985,
+      "strict_precision_wilson_95": {
+        "lower": 0.9568342712073097,
+        "upper": 0.9948857622067417
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.9568342712073097,
+        "upper": 0.9948857622067417
+      }
+    },
+    "LOC": {
+      "n": 100,
+      "accept": 99,
+      "reject": 1,
+      "relabel": 0,
+      "strict_precision": 0.99,
+      "span_validity": 0.99,
+      "strict_precision_wilson_95": {
+        "lower": 0.9455138038212946,
+        "upper": 0.9982325679358593
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.9455138038212946,
+        "upper": 0.9982325679358593
+      }
+    },
+    "ORG": {
+      "n": 75,
+      "accept": 72,
+      "reject": 0,
+      "relabel": 3,
+      "strict_precision": 0.96,
+      "span_validity": 1,
+      "strict_precision_wilson_95": {
+        "lower": 0.8888701291759625,
+        "upper": 0.9863039357398561
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.9512761575171942,
+        "upper": 1
+      }
+    },
+    "MISC": {
+      "n": 25,
+      "accept": 25,
+      "reject": 0,
+      "relabel": 0,
+      "strict_precision": 1,
+      "span_validity": 1,
+      "strict_precision_wilson_95": {
+        "lower": 0.8668077490609515,
+        "upper": 0.9999999999999999
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.8668077490609515,
+        "upper": 0.9999999999999999
+      }
+    }
+  },
+  "by_confidence_stratum": {
+    "Q1_low": {
+      "n": 94,
+      "accept": 90,
+      "reject": 3,
+      "relabel": 1,
+      "strict_precision": 0.9574468085106383,
+      "span_validity": 0.9680851063829787,
+      "strict_precision_wilson_95": {
+        "lower": 0.8956435421811827,
+        "upper": 0.9833294518499572
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.9103268539187764,
+        "upper": 0.9890873725316923
+      }
+    },
+    "Q2": {
+      "n": 94,
+      "accept": 91,
+      "reject": 1,
+      "relabel": 2,
+      "strict_precision": 0.9680851063829787,
+      "span_validity": 0.9893617021276596,
+      "strict_precision_wilson_95": {
+        "lower": 0.9103268539187764,
+        "upper": 0.9890873725316923
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.9421770870372144,
+        "upper": 0.998119604251912
+      }
+    },
+    "Q3": {
+      "n": 94,
+      "accept": 94,
+      "reject": 0,
+      "relabel": 0,
+      "strict_precision": 1,
+      "span_validity": 1,
+      "strict_precision_wilson_95": {
+        "lower": 0.9607379237084551,
+        "upper": 0.9999999999999999
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.9607379237084551,
+        "upper": 0.9999999999999999
+      }
+    },
+    "Q4_high": {
+      "n": 93,
+      "accept": 93,
+      "reject": 0,
+      "relabel": 0,
+      "strict_precision": 1,
+      "span_validity": 1,
+      "strict_precision_wilson_95": {
+        "lower": 0.960332497388265,
+        "upper": 1.0000000000000002
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.960332497388265,
+        "upper": 1.0000000000000002
+      }
+    },
+    "CENSUS": {
+      "n": 25,
+      "accept": 25,
+      "reject": 0,
+      "relabel": 0,
+      "strict_precision": 1,
+      "span_validity": 1,
+      "strict_precision_wilson_95": {
+        "lower": 0.8668077490609515,
+        "upper": 0.9999999999999999
+      },
+      "span_validity_wilson_95": {
+        "lower": 0.8668077490609515,
+        "upper": 0.9999999999999999
+      }
+    }
+  },
+  "integrity": {
+    "frozen_columns_unchanged": true,
+    "frozen_column_change_count": 0,
+    "frozen_column_changes_first_20": [],
+    "duplicate_audit_id_count": 0,
+    "duplicate_audit_ids": []
+  },
+  "source_files": {
+    "completed_workbook": {
+      "sha256": "d74e6c7deba5c0ade6ceab9baba31040683c0857ef07c713efa452d98955b2a5"
+    },
+    "adjudicated_workbook": {
+      "sha256": "44745d0b93f2b820f38a0a26fa9980fdb8f2334690ab62d0d56dcd9400fd3f95"
+    }
+  },
+  "gate_decision": "PHASE_10C_COMPLETE_PROCEED_TO_EVIDENCE_INTEGRATION",
+  "guardrail": "Pseudo-label audit evidence does not convert unreviewed pseudo-labels into GOLD."
+}
