@@ -1,4 +1,4 @@
-# Banyumasan Named Entity Recognition Experiments
+# BanyuNER - Banyumasan Named Entity Recognition Experiments
 
 Reproducible baseline experiments for named entity recognition (NER) in **Bahasa Banyumasan**, using four entity classes: `PER`, `LOC`, `ORG`, and `MISC` with the BIO tagging scheme.
 
